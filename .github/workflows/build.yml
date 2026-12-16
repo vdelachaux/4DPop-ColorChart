@@ -22,10 +22,19 @@ jobs:
       - name: Checkout current repository
         uses: actions/checkout@v6
 
+      - name: Compute bundle name from repo
+        shell: pwsh
+        run: |
+            $repoName = "${github}" -split "/" | Select-Object -Last 1
+            # Replaces dashes with spaces
+            $bundleName = ($repoName -replace "-", " ") + ".4dbase"
+            Write-Host "Bundle name will be: $bundleName"
+            echo "BUNDLE_NAME=$bundleName" >> $GITHUB_ENV
+            
       - name: Prepare build inputs
         uses: vdelachaux/prepare-build-inputs@main
         with:
-          component-name: 4DPop ColorChart
+          component-name: BUNDLE_NAME
 
       - name: Build
         uses: 4d/build4d-action@main
