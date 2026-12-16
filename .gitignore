@@ -4,6 +4,8 @@
 !.github/
 !.github/**
 
+.DS_Store
+
 #--------------------------------
 # Ignore data file
 #--------------------------------
@@ -26,7 +28,6 @@ Preferences/
 !4DPop AppMaker.*
 
 Settings/
-!Settings/buildApp.4DSettings
 
 userPreferences.*/
 
@@ -69,7 +70,7 @@ DEV/
 #--------------------------------
 # Added by user
 #--------------------------------
-
 /Components
-
-.DS_Store
+/buildApp.xml
+Preferences
+Libraries/lib4d-arm64.dylib

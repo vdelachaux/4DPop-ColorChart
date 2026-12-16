@@ -10,7 +10,7 @@
 		</data>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		i8JX5E8704YRh5N7DmBuaSMF2ho=
+		lHCn3Zry5a846ThFt+d7bAhY9M8=
 		</data>
 		<key>Resources/en.lproj/ColorChart.xlf</key>
 		<dict>
@@ -43,10 +43,6 @@
 		<data>
 		g0dgS6cY3zRMrRK/CYqzFD3IhWo=
 		</data>
-		<key>Resources/php.ini</key>
-		<data>
-		husPUmIQlX5JS1/yAv3oH2Pl7h0=
-		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -54,20 +50,28 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			KSA/dZ+tWM6GacsvOSZNeX5/ta4=
+			qyflDqK6shUkVd+X0CR2k13SaeU=
 			</data>
 			<key>requirement</key>
 			<string>identifier "4DPop ColorChart.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Libraries/lib4d-arm64.dylib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			HUFPPJC4drR7uJ41ujZvdEbVzlg=
+			</data>
 			<key>hash2</key>
 			<data>
-			N4Agy5t4EQApE8cITEXkSEm0Hl7Cwo4+UxFWUode22E=
+			d/R8UkCFhAsfZR3KmVhQVBLA3Bb/ePLyVZgNoS7Ve6A=
 			</data>
 		</dict>
 		<key>Resources/4DPop.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			S2f6ZWG0qlD7ZrkQLVgXZgbyX/s=
+			</data>
 			<key>hash2</key>
 			<data>
 			6t8tK9sSnIusEGZvMS8l4MoTAlNMiz9tSdy7yHjTvSM=
@@ -75,13 +79,21 @@
 		</dict>
 		<key>Resources/InfoPlist.strings</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lHCn3Zry5a846ThFt+d7bAhY9M8=
+			</data>
 			<key>hash2</key>
 			<data>
-			POAfZWj3lesfZ9art5nVA7jUsVr9vzwLBrPlDB8VGpM=
+			BfPqCpldQeDit6wZrT+jiZ/PZBq2AypRMLjjIUUskn4=
 			</data>
 		</dict>
 		<key>Resources/en.lproj/ColorChart.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Pwu7y9vv3VEKvsPamHt8+FwFZ8M=
+			</data>
 			<key>hash2</key>
 			<data>
 			YAm3i6OPLc/PH9TeUrGZdfzBRPmOlZWVLOlA3Sv75+Y=
@@ -91,6 +103,10 @@
 		</dict>
 		<key>Resources/fr.lproj/ColorChart.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			UwXYtDbhvKV5zfNGCDqzR2SoDM4=
+			</data>
 			<key>hash2</key>
 			<data>
 			Wly+GHsDXZbLzpYBMzSzo+WuI6vyTv37/fO/VqKNI6w=
@@ -100,6 +116,10 @@
 		</dict>
 		<key>Resources/ja.lproj/ColorChart.xlf</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			p9fEOsairkpNvDuYoZ9JEXQpIz4=
+			</data>
 			<key>hash2</key>
 			<data>
 			V7qbGXT+jqzrOU/wH4s9FdZ7i+bw6M2/2Mmly13SJos=
@@ -109,16 +129,13 @@
 		</dict>
 		<key>Resources/logo.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			g0dgS6cY3zRMrRK/CYqzFD3IhWo=
+			</data>
 			<key>hash2</key>
 			<data>
 			J35Om/NkGyFnmzKSM6+B1N6jh43D6uOObvzThzC6MnI=
-			</data>
-		</dict>
-		<key>Resources/php.ini</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			aDaIosrlvWXLrnbhGitrjf4DHNO0V1ul+R4zywIm6Do=
 			</data>
 		</dict>
 	</dict>
