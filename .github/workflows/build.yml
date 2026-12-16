@@ -25,7 +25,7 @@ jobs:
       - name: Compute bundle name from repo
         shell: pwsh
         run: |
-            $repoName = "${github}" -split "/" | Select-Object -Last 1
+            $repoName = "${{ github.repository }}" -split "/" | Select-Object -Last 1
             # Replaces dashes with spaces
             $bundleName = ($repoName -replace "-", " ") + ".4dbase"
             Write-Host "Bundle name will be: $bundleName"
