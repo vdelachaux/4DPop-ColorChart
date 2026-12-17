@@ -10,7 +10,7 @@
 		</data>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		lHCn3Zry5a846ThFt+d7bAhY9M8=
+		uRQbs+wfPZ+H5OTvgBOQGw1PAco=
 		</data>
 		<key>Resources/en.lproj/ColorChart.xlf</key>
 		<dict>
@@ -50,7 +50,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			qyflDqK6shUkVd+X0CR2k13SaeU=
+			NX+TnPy6giF5331BKX1C37YfszM=
 			</data>
 			<key>requirement</key>
 			<string>identifier "4DPop ColorChart.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
@@ -59,11 +59,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			HUFPPJC4drR7uJ41ujZvdEbVzlg=
+			56vUpYSNR7UBRdNPCeIBJUgA3W4=
 			</data>
 			<key>hash2</key>
 			<data>
-			d/R8UkCFhAsfZR3KmVhQVBLA3Bb/ePLyVZgNoS7Ve6A=
+			fVR1VkXVXjwzWQsYZAPFZFyKHnujaBMXRxHDDDcyTAU=
 			</data>
 		</dict>
 		<key>Resources/4DPop.json</key>
@@ -81,11 +81,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			lHCn3Zry5a846ThFt+d7bAhY9M8=
+			uRQbs+wfPZ+H5OTvgBOQGw1PAco=
 			</data>
 			<key>hash2</key>
 			<data>
-			BfPqCpldQeDit6wZrT+jiZ/PZBq2AypRMLjjIUUskn4=
+			bu7yuduenEn7O/hzYu4Z1897uaWw6UNyZycV0jpOT5E=
 			</data>
 		</dict>
 		<key>Resources/en.lproj/ColorChart.xlf</key>
